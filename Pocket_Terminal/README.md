@@ -1,4 +1,4 @@
-Payload inspired from live stream done on 21/31/2025 about 2hours and 13 min into the stream
+Payload inspired from the live stream done on 12/31/2025, about 2hours and 13 min into the stream
 
 Use the Up and Down arrow keys to scroll; press B to exit the terminal.
 
@@ -21,3 +21,7 @@ Version 2.0
  - Implemented a persistent loop, allowing multiple commands to be executed without restarting the payload.
  - Added color-coded logging to improve readability.
  - Added code comments for easier navigation and maintenance.
+
+Version 2.1
+- Bug fix when running a command with no output it would say "green".
+- Changed where commands are ran to the root directory.
